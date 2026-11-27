@@ -1,0 +1,44 @@
+# Copy to config.yaml and edit. Secrets (API keys, webhooks) go in environment variables / GitHub secrets, never here.
+title: Daily Stock Brief
+
+watchlist:
+  - symbol: AAPL
+    name: Apple
+  - symbol: MSFT
+    name: Microsoft
+  - symbol: NVDA
+    name: Nvidia
+  - symbol: 0700.HK            # Hong Kong
+    name: Tencent
+  - symbol: RELIANCE.NS        # India (NSE)
+    name: Reliance Industries
+  # - symbol: SPY              # ETFs work too
+  # - symbol: GP               # any market via your own CSV: data/GP.csv (add "csv" to data.providers)
+  #   name: Grameenphone
+  #   news_query: Grameenphone share
+
+data:
+  providers: [yfinance, stooq]   # tried in order; add "csv" to read data/<SYMBOL>.csv
+  history: 2y                    # 1y minimum for the backtest; 2y recommended
+  csv_dir: data
+
+analysis:
+  backtest: true
+  backtest_horizon: 20           # trading days ahead used to judge the score
+
+news:
+  enabled: true                  # Google News RSS, no key needed
+  max_items: 3
+
+llm:
+  provider: none                 # none | openai | anthropic | gemini   (key in env LLM_API_KEY)
+  # model: <model name>          # e.g. a current OpenAI, Claude or Gemini model, or a local Ollama model
+  # base_url: http://localhost:11434/v1   # for Ollama / LM Studio / DeepSeek / Groq / OpenRouter (provider: openai)
+
+market:
+  skip_if_stale: true            # don't send a brief when the latest data is old (weekends/holidays)
+  max_stale_days: 4
+
+output:
+  dir: reports                   # Markdown + JSON + HTML per day, plus latest.md
+  site_dir: site                 # site/index.html → publish with GitHub Pages
