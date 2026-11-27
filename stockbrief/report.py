@@ -14,6 +14,10 @@ def pct(x, d=1):
     return "—" if x is None else f"{x:+.{d}%}"
 
 
+def share(x):
+    return "—" if x is None else f"{x:.0%}"
+
+
 def num(x, d=2):
     return "—" if x is None else f"{x:,.{d}f}"
 
@@ -48,7 +52,7 @@ def markdown(brief: dict) -> str:
                     "| Score bucket | Days | Avg return | Positive |", "|---|---:|---:|---:|",
                     f"| all days | {bt['days']} | {pct(bt['base_avg_return'])} | {bt['base_hit_rate']:.0%} |"]
             for b in bt["buckets"]:
-                out.append(f"| {b['bucket']} | {b['days']} | {pct(b['avg_return'])} | {'—' if b['hit_rate'] is None else f'{b['hit_rate']:.0%}'} |")
+                out.append(f"| {b['bucket']} | {b['days']} | {pct(b['avg_return'])} | {share(b['hit_rate'])} |")
             out.append("")
         if r["news"]:
             out += ["**Headlines**", *[f"- [{h['title']}]({h['link']}) — {h['source']} {h['published']}" for h in r["news"]], ""]
@@ -107,7 +111,7 @@ def _card(r: dict) -> str:
     if bt:
         rows = f'<tr><td>all days</td><td class="r">{bt["days"]}</td><td class="r">{pct(bt["base_avg_return"])}</td><td class="r">{bt["base_hit_rate"]:.0%}</td></tr>'
         rows += "".join(f'<tr><td>{e(b["bucket"])}</td><td class="r">{b["days"]}</td><td class="r">{pct(b["avg_return"])}</td>'
-                        f'<td class="r">{"—" if b["hit_rate"] is None else f"{b["hit_rate"]:.0%}"}</td></tr>' for b in bt["buckets"])
+                        f'<td class="r">{share(b["hit_rate"])}</td></tr>' for b in bt["buckets"])
         bt_html = (f'<details><summary>Backtest: does the score help for {e(f["symbol"])}?</summary><p class="muted">{e(bt["verdict"])}</p>'
                    f'<table class="t"><tr><th>Score bucket</th><th class="r">Days</th><th class="r">Avg {bt["horizon"]}-day return</th><th class="r">Positive</th></tr>{rows}</table></details>')
     news = "".join(f'<li><a href="{e(h["link"])}" rel="noopener" target="_blank">{e(h["title"])}</a> <span class="muted">{e(h["source"])} {e(h["published"])}</span></li>' for h in r["news"])
@@ -121,7 +125,7 @@ def _card(r: dict) -> str:
   <div class="legend"><i class="k px"></i>close <i class="k s20"></i>20-day <i class="k s50"></i>50-day</div>
   <p class="story">{e(r["narrative"])} <span class="badge" title="{e(r["narrative_source"])}">{badge}</span></p>
   {f'<ul class="flags">{flags}</ul>' if flags else ""}
-  <div class="kv"><div><span>Support</span>{sup}</div><div><span>Resistance</span>{res}</div><div><span>RSI</span>{num(f["rsi14"], 0)}</div><div><span>Volatility</span>{"—" if f["volatility_annual"] is None else f'{f["volatility_annual"]:.0%}'}</div></div>
+  <div class="kv"><div><span>Support</span>{sup}</div><div><span>Resistance</span>{res}</div><div><span>RSI</span>{num(f["rsi14"], 0)}</div><div><span>Volatility</span>{share(f["volatility_annual"])}</div></div>
   <details><summary>Score breakdown</summary><table class="t comps">{comps}</table></details>
   {bt_html}
   {f'<details open><summary>Headlines</summary><ul class="news">{news}</ul></details>' if news else ""}
