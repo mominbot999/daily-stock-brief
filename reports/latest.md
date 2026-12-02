@@ -1,20 +1,20 @@
-# Daily Stock Brief — 2026-11-30
+# Daily Stock Brief — 2026-12-02
 
-_Generated 2026-12-01 11:11 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
+_Generated 2026-12-02 17:50 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
 
 | Symbol | Close | 1D | 20D | Score | Condition |
 |---|---:|---:|---:|---:|---|
-| **AAPL** Apple | 354.00 | -1.3% | +2.8% | 85 | Strong uptrend |
-| **RELIANCE.NS** Reliance Industries | 1,369.10 | -1.0% | +17.5% | 66 | Constructive |
-| **MSFT** Microsoft | 487.20 | -1.1% | -6.5% | 47 | Neutral |
-| **NVDA** Nvidia | 152.55 | +1.4% | -25.4% | 36 | Weak |
+| **AAPL** Apple | 351.23 | +0.0% | +5.9% | 80 | Strong uptrend |
+| **RELIANCE.NS** Reliance Industries | 1,349.10 | -1.5% | +3.8% | 64 | Constructive |
+| **MSFT** Microsoft | 474.83 | -0.1% | -8.7% | 37 | Weak |
+| **NVDA** Nvidia | 152.40 | -2.7% | -26.3% | 32 | Weak |
 | **0700.HK** Tencent | 350.00 | -2.6% | -11.9% | 26 | Weak |
 
 ## AAPL · Apple
 
-**85/100 · Strong uptrend** · close 354.00 (-1.3%) · 2026-11-30
+**80/100 · Strong uptrend** · close 351.23 (+0.0%) · 2026-12-02
 
-Apple fell 1.3% to 354.0 on 2026-11-30; the technical score is 85/100 (strong uptrend). Price is above the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 55: positive momentum without being overbought. Chart levels: support near 351.46 and resistance near 360.83. Historically, the score made little difference to 20-day returns for this symbol.
+Apple was flat to 351.23 on 2026-12-02; the technical score is 80/100 (strong uptrend). Price is above the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 52: positive momentum without being overbought. Chart levels: support near 345.66 and resistance near 360.83. Historically, the score made little difference to 20-day returns for this symbol.
 <sub>Summary: template</sub>
 
 **Score breakdown**
@@ -22,101 +22,101 @@ Apple fell 1.3% to 354.0 on 2026-11-30; the technical score is 85/100 (strong up
 | Component | Points | Why |
 |---|---:|---|
 | Trend | 30/30 | Price is above the 20-day average; Price is above the 50-day average; Price is above the 200-day average (long-term uptrend); 20-day average is above the 50-day average; 50-day average is rising |
-| Momentum | 20/25 | RSI 55: positive momentum without being overbought; MACD is above its signal line |
-| Range position | 14/15 | Price is at 94% of its 52-week range; Trading near a 52-week high |
-| Volume | 6/15 | Down day on 1.2× average volume (light selling) |
-| Risk | 15/15 | Moderate volatility (28% annualised) |
+| Momentum | 12/25 | RSI 52: positive momentum without being overbought; MACD is below its signal line |
+| Range position | 14/15 | Price is at 92% of its 52-week range |
+| Volume | 9/15 | Up day on 0.2× average volume |
+| Risk | 15/15 | Moderate volatility (26% annualised) |
 
-**Levels** — support: 351.46, 345.66, 339.50 · resistance: 360.83 · ATR 2.3% of price
+**Levels** — support: 345.66, 339.50, 334.45 · resistance: 360.83 · ATR 2.2% of price
 
-**Backtest (20-day forward returns, 211 days)** — Historically, the score made little difference to 20-day returns for this symbol.
+**Backtest (20-day forward returns, 212 days)** — Historically, the score made little difference to 20-day returns for this symbol.
 
 | Score bucket | Days | Avg return | Positive |
 |---|---:|---:|---:|
-| all days | 211 | +2.4% | 66% |
+| all days | 212 | +2.4% | 66% |
 | score < 40 | 15 | -0.8% | 60% |
-| 40–60 | 52 | +2.4% | 62% |
+| 40–60 | 53 | +2.5% | 62% |
 | score ≥ 60 | 144 | +2.7% | 68% |
 
 **Headlines**
-- [Apple Stock Has 3 Things Going for It in 2027. Here’s My Price Target - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhjckIzQThzNXJUVXhqNzRLVUp1eEhsY1p2VDVNTGhOblRmOFJxXzRKV09wZkFhbmF1U3JIaEsxclB4Y0Fwc0RiajhCMGJDanpSbEVZdGg1SlhaNy1VNGxaTWJKU1RnUmdPSFMxdkxSYkFXb2F3azV3TGdlVVhDT1pmQldxVklzTXJiR3E2bVppNkQzeVE?oc=5) — Yahoo Finance 2026-11-24
+- [Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5) — Yahoo! Finance Canada 2026-12-01
 - [Apple Stock Isn’t Just an Anti-AI Haven. It’s an All-Purpose Winner. - Barron's](https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5) — Barron's 2026-11-27
-- [Why Should Apple Stock Holders Watch The December Quarter? - Trefis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkk2Tjg4WmNVVXBSdXVSREd0Z3dLWGtqWUxjZURfZjFGTjJrNllfcHVyVmpWdTB3ZDV4a1J1SXV5aFQxTzNfcml4WHpnalNYOTYwVkRueWRNaGdSSkg1MEJaZkJTcnVnUDhZeDAyaWJrUmgyNFBPS19qYUlVelZBc1V5TGFqOTNudF9PUWh5MHR4NGVOMks2VFpJR3JZRHBicUFzb2Fqcmo4NUh0OVJtR0pnS25PNzVHZHc?oc=5) — Trefis 2026-11-27
+- [AAPL Stock Quote Price and Forecast - CNN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5) — CNN 2026-11-30
 
 
 ## RELIANCE.NS · Reliance Industries
 
-**66/100 · Constructive** · close 1,369.10 (-1.0%) · 2026-12-01
+**64/100 · Constructive** · close 1,349.10 (-1.5%) · 2026-12-02
 
-Reliance Industries fell 1.0% to 1,369.1 on 2026-12-01; the technical score is 66/100 (constructive). Price is above the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 63: positive momentum without being overbought. Chart levels: support near 1,336.36 and resistance near 1,425.66. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
+Reliance Industries fell 1.5% to 1,349.1 on 2026-12-02; the technical score is 64/100 (constructive). Price is below the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 56: positive momentum without being overbought. Chart levels: support near 1,336.36 and resistance near 1,362.9. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
 <sub>Summary: template</sub>
 
 **Score breakdown**
 
 | Component | Points | Why |
 |---|---:|---|
-| Trend | 30/30 | Price is above the 20-day average; Price is above the 50-day average; Price is above the 200-day average (long-term uptrend); 20-day average is above the 50-day average; 50-day average is rising |
-| Momentum | 12/25 | RSI 63: positive momentum without being overbought; MACD is below its signal line; MACD crossed its signal line today |
-| Range position | 7/15 | Price is at 48% of its 52-week range |
-| Volume | 6/15 | Down day on 1.0× average volume (light selling) |
-| Risk | 11/15 | Elevated volatility (41% annualised) |
+| Trend | 24/30 | Price is below the 20-day average; Price is above the 50-day average; Price is above the 200-day average (long-term uptrend); 20-day average is above the 50-day average; 50-day average is rising |
+| Momentum | 12/25 | RSI 56: positive momentum without being overbought; MACD is below its signal line |
+| Range position | 6/15 | Price is at 44% of its 52-week range |
+| Volume | 6/15 | Down day on 0.9× average volume (light selling) |
+| Risk | 15/15 | Moderate volatility (15% annualised) |
 
-**Levels** — support: 1,336.36, 1,300.12, 1,275.55 · resistance: 1,425.66, 1,466.42, 1,482.64 · ATR 2.1% of price
+**Levels** — support: 1,336.36, 1,300.12, 1,275.55 · resistance: 1,362.90, 1,425.66, 1,466.42 · ATR 2.2% of price
 
-**Backtest (20-day forward returns, 208 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
+**Backtest (20-day forward returns, 209 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
 
 | Score bucket | Days | Avg return | Positive |
 |---|---:|---:|---:|
-| all days | 208 | +0.7% | 49% |
+| all days | 209 | +0.7% | 49% |
 | score < 40 | 57 | +2.4% | 61% |
 | 40–60 | 60 | +1.1% | 40% |
-| score ≥ 60 | 91 | -0.6% | 46% |
+| score ≥ 60 | 92 | -0.5% | 47% |
 
 **Headlines**
-- [Reliance, Inc. (RS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiT0FVX3lxTE16TWc0eUpUOUEtSWVZTzBRRENmZTQ5bjVPYy01UjdncS1qVXhZSXQ1X280UzVMdmtQc0hlZWRhNnFqcU1SNllNd2xHYnRIWDQ?oc=5) — Yahoo! Finance Canada 2026-11-28
-- [Reliance Industries slips Friday, underperforms market - MarketWatch](https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1lINVJwdDZQLXpkM3RyazhrZWRqbFdiZV9MSEZ4eWFZaS1GY1dtbDltZW12QWxfTUlzQU9GUGptcEFtMGZvQVRlX3FYVTZuZ2JwN0tTTWNWdFU3MWFwNV95UFNuTkVwa2JBekpVeUFKdFZ6Z0hST3UzLW1YWk12RVF1Si04S2R4REgyZFNYYTRGR3JQdG1LLWdVN1lhaHFsUWZRLVA4TmZQbkRFOXc?oc=5) — MarketWatch 2026-11-27
+- [Reliance, Inc. (RS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiT0FVX3lxTE16TWc0eUpUOUEtSWVZTzBRRENmZTQ5bjVPYy01UjdncS1qVXhZSXQ1X280UzVMdmtQc0hlZWRhNnFqcU1SNllNd2xHYnRIWDQ?oc=5) — Yahoo! Finance Canada 2026-12-01
 - [Reliance Industries advances Monday, underperforms competitors - MarketWatch](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONW1TMnA4VHFRN1B6aUF2YmZNSEd2Zk0tTkQzUWl0QndkTnBySE9UYnlfXy02b2czak5Md0NxZEFpd1pTSHVoX3dCMUF2OURnTzBjSjFqNkpLMFZEa1Zud09UY29acWVOQ2Q3eEVXWUFTMFBGOC1ZSDFFMUV3Ukp6eWhiZkdOdEhEN3ZxSWV4ekJUTUJCTUJ3dU5HV2R0cVNjYXZKZnBxOEZ1UXU4UjZMSFc5ZnJnenhfZTR2bW9rY2NfZzYzZG5mYUx6eWgtTEowRG1FcUZ3?oc=5) — MarketWatch 2026-11-30
+- [RIL Share Price Recovers From October Low as Reliance Promoters Buy 87.17 Lakh Shares Worth ₹1,200 Crore - Kotak Neo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWFE2YTNKbFBHdDJEV2lWV1kyc1BxVGNPTFJvT2hEZmlLUzNhR1F6Q3FudmJrT0pCRXp1clpQQVVibDVCQVJKeDBjUWktRjdESWJxTnF1MHEzUnl6alZBX25EeTJ4UzhEYmt1Y2VUTlRxeUozd2RvT0lmQjduT1haSGZqRmdKWmdIV0hYSVFxemhHT3JyZ0xSU2JFMVNwWW9UQjg0TGpZUVN6bTgtd2w3SDRUZWpFa1FYVjRHZ3FqTU53c3cwWnVMblJYejd4SFBJVzNfQjlOQQ?oc=5) — Kotak Neo 2026-12-02
 
 
 ## MSFT · Microsoft
 
-**47/100 · Neutral** · close 487.20 (-1.1%) · 2026-11-30
+**37/100 · Weak** · close 474.83 (-0.1%) · 2026-12-02
 
-Microsoft fell 1.1% to 487.2 on 2026-11-30; the technical score is 47/100 (neutral). Price is below the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 38: weak momentum. Chart levels: support near 482.28 and resistance near 507.88. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
+Microsoft fell 0.1% to 474.83 on 2026-12-02; the technical score is 37/100 (weak). Price is below the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 34: weak momentum. Chart levels: support near 465.73 and resistance near 482.28. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
 <sub>Summary: template</sub>
 
 **Score breakdown**
 
 | Component | Points | Why |
 |---|---:|---|
-| Trend | 12/30 | Price is below the 20-day average; Price is below the 50-day average; Price is above the 200-day average (long-term uptrend); 50-day average is rising |
-| Momentum | 8/25 | RSI 38: weak momentum; MACD is below its signal line; MACD histogram is improving |
-| Range position | 10/15 | Price is at 66% of its 52-week range |
-| Volume | 6/15 | Down day on 1.4× average volume (light selling) |
-| Risk | 11/15 | Elevated volatility (38% annualised) |
+| Trend | 8/30 | Price is below the 20-day average; Price is below the 50-day average; Price is above the 200-day average (long-term uptrend) |
+| Momentum | 3/25 | RSI 34: weak momentum; MACD is below its signal line |
+| Range position | 9/15 | Price is at 60% of its 52-week range |
+| Volume | 6/15 | Down day on 0.3× average volume (light selling) |
+| Risk | 11/15 | Elevated volatility (36% annualised) |
 
-**Levels** — support: 482.28, 465.73, 432.10 · resistance: 507.88, 516.78, 554.08 · ATR 3.3% of price
+**Levels** — support: 465.73, 432.10, 422.81 · resistance: 482.28, 507.88, 516.78 · ATR 3.2% of price
 
-**Backtest (20-day forward returns, 211 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
+**Backtest (20-day forward returns, 212 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
 
 | Score bucket | Days | Avg return | Positive |
 |---|---:|---:|---:|
-| all days | 211 | +1.8% | 55% |
+| all days | 212 | +1.7% | 55% |
 | score < 40 | 36 | +4.4% | 61% |
 | 40–60 | 58 | +2.3% | 52% |
-| score ≥ 60 | 117 | +0.7% | 55% |
+| score ≥ 60 | 118 | +0.6% | 54% |
 
 **Headlines**
-- [Microsoft stock consolidates near $497.38 resistance while intraday buyers show dominance - Traders Union](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlRzN0lfSDBvZ0xCbXVMSkJ1QnBxcm5lXzNmS08yV0Nmek1lNnlQWmJ3MFpwSDM3THktYUtzM3F4Yi1tY2swcGlRNlR4Q0l1ZnZ3bWY1OFNIdmpBbXo1RERqY01nOHZaRk01eVY3R0xDbjVlWTdtOFM1S0d2OWJSQ1JEay1ISDYxOVVkaDUydC1hZw?oc=5) — Traders Union 2026-11-30
-- [Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now? - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDRtekFKaGVnZ1lZanh5U1F2ZEVodndVeEhaanMyT1pleE42aE9Qa000TUpRbzljVGZWN1Nua3pqd2J0bXcyczZWU1hzMEs2aXIzZk1KdWxfLVBZMFEyWTZ3WWxvWWg5YzlpWG5NTXl2b3YwblVHRWplOXZHS1RMYVM0YlRUSlRFNmRPZ2hQU013MW8?oc=5) — Yahoo Finance 2026-11-26
-- [Is Microsoft Stock Underperforming the S&P 500? - Barchart.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOXdiZnRtdHEyOEZoUTFUNnJEaHlHR1NzWEstRy13QkFmTUl5MFdhdDZ3NnhnYkx1SnZLa0VIM21VT3FWc2FQejdjLUpHbnVOYjJKTlR3OXktVC1uRHR3LVMyN3MwUEw2M3MxMFdMS2M2MEdrN0JoMmVQZjk4TWdOMEtCV2lJRy1XQi01N1dSdjVwWjY1?oc=5) — Barchart.com 2026-11-27
+- [Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It. - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdjJmM1FjMmZSazZoYUxBZDhvUXZvSFJUdXR4MTJqeENWMVFGV0stZUdFa2J4dGFNR01Pekl4OEpaTlFhUFFCeDM1Tm1aT1hlZFotX01BY2ktenRQd3Z5c1Nfb1lBWDNqc2UxaWljbVhteEV3dGJZTjhBZEtWdW4tMHFGOXB6VDVYeVFPTlRUNFF6d1RjQllnTlF3?oc=5) — Yahoo Finance 2026-12-01
+- [Microsoft Stock Is Approaching a Potential 2027 Breakout - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVBIM1RoZndsSXFPWnUwcEVPQzRXYTFzTW9TNGxWZEJqS3BqY0tVa1ktVUpkSWVkZGdzQ3d6Qkd4enhfclhNdWVMejZWLTJEbmlESXVoU3p5ZjlIMHFVdjk0blc3UkdtT0gtQzdsRnhjV3hyTWFkSXR2cFd0YjlYSnM4MVE2QnB5NFNNTnFiaVo1dWFuNlAyRXVrdEdlSjZzUGc?oc=5) — 24/7 Wall St. 2026-12-01
+- [Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says - CNBC](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5) — CNBC 2026-12-01
 
 
 ## NVDA · Nvidia
 
-**36/100 · Weak** · close 152.55 (+1.4%) · 2026-11-30
+**32/100 · Weak** · close 152.40 (-2.7%) · 2026-12-02
 
-Nvidia rose 1.4% to 152.55 on 2026-11-30; the technical score is 36/100 (weak). Price is below the 20-day average, and price is below the 200-day average (long-term downtrend). RSI 39: weak momentum. Watch: very high volatility (128% annualised). Chart levels: support near 124.5 and resistance near 169.67. Historically, the score made little difference to 20-day returns for this symbol.
+Nvidia fell 2.7% to 152.4 on 2026-12-02; the technical score is 32/100 (weak). Price is below the 20-day average, and price is below the 200-day average (long-term downtrend). RSI 40: weak momentum. Watch: very high volatility (128% annualised). Chart levels: support near 124.5 and resistance near 170.03. Historically, the score made little difference to 20-day returns for this symbol.
 <sub>Summary: template</sub>
 
 **Risk flags**
@@ -127,26 +127,26 @@ Nvidia rose 1.4% to 152.55 on 2026-11-30; the technical score is 36/100 (weak). 
 | Component | Points | Why |
 |---|---:|---|
 | Trend | 0/30 | Price is below the 20-day average; Price is below the 50-day average; Price is below the 200-day average (long-term downtrend) |
-| Momentum | 16/25 | RSI 39: weak momentum; MACD is above its signal line; MACD histogram is improving; MACD crossed its signal line today |
-| Range position | 4/15 | Price is at 24% of its 52-week range |
-| Volume | 9/15 | Up day on 0.8× average volume |
+| Momentum | 16/25 | RSI 40: weak momentum; MACD is above its signal line; MACD histogram is improving |
+| Range position | 4/15 | Price is at 23% of its 52-week range |
+| Volume | 6/15 | Down day on 0.3× average volume (light selling) |
 | Risk | 7/15 | Very high volatility (128% annualised) |
 
-**Levels** — support: 124.50 · resistance: 169.67, 177.98, 193.33 · ATR 8.2% of price
+**Levels** — support: 124.50 · resistance: 170.03, 177.98, 193.33 · ATR 7.7% of price
 
-**Backtest (20-day forward returns, 211 days)** — Historically, the score made little difference to 20-day returns for this symbol.
+**Backtest (20-day forward returns, 212 days)** — Historically, the score made little difference to 20-day returns for this symbol.
 
 | Score bucket | Days | Avg return | Positive |
 |---|---:|---:|---:|
-| all days | 211 | +2.3% | 59% |
+| all days | 212 | +2.2% | 59% |
 | score < 40 | 19 | +4.8% | 47% |
-| 40–60 | 61 | +2.2% | 66% |
+| 40–60 | 62 | +1.7% | 65% |
 | score ≥ 60 | 131 | +2.0% | 58% |
 
 **Headlines**
-- [Nvidia stock cools after Huang’s return-driven surge - Al Jazeera](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjJVOFZYSk5kbjVGWlFnUFNjQzMwcDFRZkROWkdjYlQ4dllhYjNFS2ZaT0JKUDdxV2h5ZVc0UHhQUGhFSXFUdFFScXR5eEZsMG1aRVBNbm95dldZRWdhQXRFdXNHRkszc3luSWhZcG05dS1PTFJEejIxQ2prazVzdHNwSjJWeDZNM3lKSzR4SHNqYzA4X29tMTFjM0HSAaIBQVVfeXFMT24xTXNMOG9Hc0xRVGVIejZzblEtRXVkNEoyYkhzODVkUlc3MkdQcmtsaWtGRUp1X056ZXVZU1VRazY4YUdKMW9ONm1Ock9MS0ZfcmthdlBrUnpSZm9JeVpVNVlYQUtYU3FIVVQzUEhhdzFiVGZCSV8zcm9YSnBuWkRjLUhkMlNMa091MThydF9iUjI1OTFfcHd0R0NDVTByeFpR?oc=5) — Al Jazeera 2026-11-24
+- [Nvidia’s Washington Problem Isn’t Over as the Stock Falls - Barron's](https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5) — Barron's 2026-12-02
+- [Nvidia stock is still paying the price for the Jensen Huang CEO drama - Yahoo Finance](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEw1bXM4LW9fQ280Q256NWtHYXowN2YzeGFmb29VZzVZcXZacTNwODZubi1TR2lzSXYtZFUzWVpMS2RPdkdYeVZmd29HMkZNaFZOdXlQRl9vN3czUDNoUFZENUtvQ0ltWUdGUHR4OXNTdFNzMkRLNHJMTUUwYkJobmNTd1R4aExmRjhFTExpaFJhdTJ5MlJOWnZEelltN0QwMzZGbTlmRHYwTnl4amQ0M1VwYkVCcl9zdVVHaVY0UGI4Y3J4WThVOTZlSWxOUQ?oc=5) — Yahoo Finance 2026-11-27
 - [A Rumored $300 Million Score on Nvidia’s Stock Surge Isn’t Backed by Trading Records - The New York Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeldqODRQRTNYOTNIYmNYSC1NREZjZTdvZUwwT1NkNWZ3TFJYMVQ5VF9FeDJmcG1nV0NGRFlscmpIR2ZmT1JteEdYLUxpa01yR3htWUJlbXJEVnM4dmRlNUF6ejdOTHh1N0RfQkpYTWhJTkdEYjExV1MxT3JDZWluLTJ2d0hYdXRmdWk0?oc=5) — The New York Times 2026-11-25
-- [Khanna denies knowing Huang allegations before selling Nvidia stock - The Hill](https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUtxNHF6ZUw5ZnFxdUNOcUhTSWFxNHdlcXltel9vM1VOWGpmTHRYbEZETUFxYTlOQ0lHVENmMUc4ZmN0OVQ5LVlDeHRtSjd0bUN3bi1xeGFsWWRhOTNjVHM1X29fa25ieUNpU3pyN1FKbV91TGttaVBrVzRnd3JicUxEOHByQlHSAYwBQVVfeXFMTWdGUjBLWUVVMk9HOHRpdEZjaklQWkFmZnF4Q09sUC1qUVNYSHBwOWpCcDlMZDZkS3g0VEtpa1JwOXRoZGJpZ3B1SVl2Ym9JR0FudGw3cDBGWkRWam5BOGN6d2VmclBlTnVta0s4LVN1VmJBM1g3S2MwbDZLc3pwZmdfbFhXS0s1aExZNTY?oc=5) — The Hill 2026-11-29
 
 
 ## 0700.HK · Tencent
@@ -178,7 +178,7 @@ Tencent fell 2.6% to 350.0 on 2026-12-01; the technical score is 26/100 (weak). 
 | score ≥ 60 | 88 | -0.8% | 43% |
 
 **Headlines**
-- [Tencent Holdings Limited (TCEHY) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yREFGYmdpZ0Z1Z0JyT1JCV3JQMmQ3bmRVUmJsN2pSR3JIdXp6SkFFeVVKYzR0a2lrZFdEckdsNDZlZm5yOXU2RFNLN2xOYXVaZVNz?oc=5) — Yahoo! Finance Canada 2026-11-28
-- [Prosus Posts Lower Net Profit on Smaller Gain From Tencent Stock Sales - WSJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdG9JQ3Z3MlZ4REdhd091MlBJdXNyakR0cWQwUXlMdUZKZEVXTjdZbWxFZTZRZjhia1VvMTJuMDdXVThBVVZkZlh4WDQ5ZlN4MlRValNxa0xpYXJ3cVhxNXA0VVVadnAxSjVRWF9PS0ZyUU9pUDMwc2Vmc0VTZm9GNkZST1Y1YWNjam5tVFJBZUVzRlJFc3NJcGFJdFU5WkdlMUpuc0R1M1cyc0Nlb3VxVFAzUEd2UkxX?oc=5) — WSJ 2026-11-25
-- [Tencent (SEHK:700) Stock May Be Reasonable As AI Costs Rise - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUk3SC1jYXF5MjlVbU5MU0Q3bVAyQkMwMkZWaWY5UXo5MGUtd1NEcFJWSUVVR2Z3QWM2MUlpTEFiM0c2T21LLURtYTFTSXBsYXFjSm9LbTFZNWVEakJQelVEbWtFbGZwMWczcV9YZzRKaDdsTXpEM2ctcm93RE9POGdndl9JdXJWbzNGMW15SWpKYjJpNFE?oc=5) — Yahoo Finance 2026-11-25
+- [Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash Flow - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXowSlRGYTgtN2xOR1NXQ2RTQy1RN01acDVXRWhYSzRWcWZyOE56SWNPdlYwOUk1Z2x1emtEZGVub3VEWGpjZ1ZBUGN3cXZSbF9XWE9BRkFmVDlsTEgyOVVZSmRCSjhqNWpXVElLWm1mQWlkekxFakliTlFCMHllRWJ6OUEyZmRySWZmREZFUE5USjRpSTRMWHpmcWpmLUhDVDBUQw?oc=5) — Yahoo Finance 2026-11-27
+- [Tencent Holdings Stock Sheds 1.4% in Hong Kong - Moomoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGJWV1Uwc3VaYks5YTdla1JJUEtkOFVNWWhsSnlpYkR2bkREbUxxQzZjZzNDX0YtSF9IcnVBYlJGQ2lyMUZEbGJ0QUIyNF9VM1lZOGNzVVE5a19TbXMxRU1pRDlxN3ptTFNVQ0dhTkVzT1BmbVZDa1pKbGVHa0lYX2pEbzZMMmNTdDNZWWhsSW83QXM?oc=5) — Moomoo 2026-12-02
+- [Why is Big Short trader buying Chinese tech while staying bearish on Nvidia? - South China Morning Post](https://news.google.com/rss/articles/CBMizgFBVV95cUxObXh1c21nSE5USTNLeEJ3Mjc2VXlMM1RMeElvT0VQS0hFZVV2UlMtc3pCLUlKVW44V2JaelR2Vzg3TTA3QzdXcnFhOTM1UXQ4NDc3UXN5TmtTb3FxbTcyZ1NkZ1hNSktETkQzYkdWZ1laNEdBUkJCcFA1OFJJRFV6UndPd0hINWUzU0NGLURDM0tldzdUTXJQbE1iRHE3aTY1dnpCdlJZZUMydGRfaDZ0QTU5UlA3Q3k3VHdQNGUtQ2NIVEpkMTM4aTVrUXRuUdIBzgFBVV95cUxOenM5cmpQbmF3RTk2VUxqRTNnOTlBRXozeDhUQ2ZfYXlhb1BfSkZNTHhQYjMwMnRieWJEUGdvNl9ES3hBVkd3VEhhNlN0WWVNY0FSSXhmTkpaeGhuRjVRbGs2ZGE4aGZLOW1FOE9Sd0JWTkNEWWFMMzN3Slg0SHN1QjhSOEVQRTF2RG1JQklQenNZM1RDeGVJSk10eW9ZS1BTWUVGc0wtYW5BdXdiS3ZIc3daRmlaaWlLVHBINHQtSkl5eDBvaUxtYUNVY0RXQQ?oc=5) — South China Morning Post 2026-12-01
 
