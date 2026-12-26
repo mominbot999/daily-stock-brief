@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 02:45 UTC",
+ "generated_at": "2026-12-26 02:38 UTC",
  "results": [
   {
    "symbol": "AAPL",
@@ -86,9 +86,9 @@
      "all_days_avg_return": 0.0276
     },
     "headlines": [
-     "How to Buy Apple Stock (AAPL): Everything You Need to Know - The Motley Fool",
-     "What Could Send Apple Stock Higher? - Trefis",
-     "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal - Yahoo Finance"
+     "META_TITLE_QUOTE - Yahoo Finance",
+     "AAPL Stock Quote Price and Forecast - CNN",
+     "How to Buy Apple Stock (AAPL): Everything You Need to Know - The Motley Fool"
     ]
    },
    "assessment": {
@@ -175,49 +175,49 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.02761060153582926,
+    "base_avg_return": 0.02761060105717107,
     "base_hit_rate": 0.6872037914691943,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 13,
-      "avg_return": 0.05985405406275014,
+      "avg_return": 0.05985403083840614,
       "hit_rate": 1.0
      },
      {
       "bucket": "40–60",
       "days": 54,
-      "avg_return": 0.03807425233724226,
+      "avg_return": 0.03807425380142394,
       "hit_rate": 0.7037037037037037
      },
      {
       "bucket": "score ≥ 60",
       "days": 144,
-      "avg_return": 0.020775865243285688,
+      "avg_return": 0.02077586608949253,
       "hit_rate": 0.6527777777777778
      }
     ],
-    "edge": -0.006834736292543574,
+    "edge": -0.00683473496767854,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
+    {
+     "title": "META_TITLE_QUOTE - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-25"
+    },
+    {
+     "title": "AAPL Stock Quote Price and Forecast - CNN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
+     "source": "CNN",
+     "published": "2026-12-24"
+    },
     {
      "title": "How to Buy Apple Stock (AAPL): Everything You Need to Know - The Motley Fool",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVlYMDl5NVZSUW9mUkxodEZ3Z2l0bk9uMVJkeXJvM0pVYk04Sk90MjRmMk5GZmV5OHpNRHY2SW81UEJMMlF2V0xoNks3akw5SWJyZVlFZVd1RWRPRG9BZ3hrWjlQakZwcDdualN1TkUtOWcwWDdmZHBhWnFXTFFvTEx5b1R4QWpv?oc=5",
      "source": "The Motley Fool",
      "published": "2026-12-22"
-    },
-    {
-     "title": "What Could Send Apple Stock Higher? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFRSOGJveElJYmxGMUpNdU1SNzlOOHFlTG9jeWRtZFJZQUJIYWxuaEZxWDlfWmlQVXZSTEZCZ09ZTmdJZUE1djl3WVVNdGczcnBuLXZNX1VIOHNtUzgtSDRnVFc4ZkpBTVE3LVRQUzRrT3lUT2hFTnFIbHIwdkZVQ3VaZFlZV0phY3pYTnV2eVFLUUlsYUFIem5lbw?oc=5",
-     "source": "Trefis",
-     "published": "2026-12-23"
-    },
-    {
-     "title": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2JzSmZxQkI2bXFXSGlaUlZ5a3d0WEx0eENfZW5td3VxN1BqcS1GWWhGSmNMWktCTkpOX2dLNXhuV2JMMFZMZmluNDA1OEZVTHdDMUpqeE54ZXFEWURKdUNodDUyTFlSU0ZjeHQybjJtOVlqM1ZmVUZyMEo0czVjcHVKclhVQ3ZXUlFDa2dmb19yZkJO?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-18"
     }
    ],
    "narrative": "Apple rose 0.9% to 345.67 on 2026-12-24; the technical score is 84/100 (strong uptrend). Price is above the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 53: positive momentum without being overbought. Chart levels: support near 339.5 and resistance near 353.08. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.",
@@ -970,9 +970,9 @@
      "all_days_avg_return": 0.0145
     },
     "headlines": [
-     "Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Business Daily",
-     "Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis",
-     "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028? - Yahoo Finance"
+     "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0 - Yahoo Finance",
+     "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
+     "Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis"
     ]
    },
    "assessment": {
@@ -1062,49 +1062,49 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.014477222630034717,
+    "base_avg_return": 0.014477220643456084,
     "base_hit_rate": 0.5260663507109005,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 39,
-      "avg_return": 0.06021487033030342,
+      "avg_return": 0.060214866217590104,
       "hit_rate": 0.5897435897435898
      },
      {
       "bucket": "40–60",
       "days": 53,
-      "avg_return": 0.007856667040589647,
+      "avg_return": 0.00785666230458862,
       "hit_rate": 0.41509433962264153
      },
      {
       "bucket": "score ≥ 60",
       "days": 119,
-      "avg_return": 0.00243622419247261,
+      "avg_return": 0.0024362241272270833,
       "hit_rate": 0.5546218487394958
      }
     ],
-    "edge": -0.012040998437562107,
+    "edge": -0.012040996516229,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
     {
-     "title": "Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Business Daily",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzJUaXhsTXZpOFZISk50T2tELWRlZmp0UmhiRklzNUY3SzMzb3BjOW1iSnRvOWtkMUVwbndvNlpsbHlQYzRZY3JMdEw1aTVzQzVGYXdoUElyTlJ6M3lhS3hsUHlkZ01rTDZvQzJ2N2dTVXl6dnJhNjNVblJCV0FPSXAzTXdFajBMajJVd0NMQ21UbTVzOXJB?oc=5",
-     "source": "Investor's Business Daily",
-     "published": "2026-12-18"
+     "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0 - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1lqSGRRM3Nuck13amZld05WejFrSjYxMXQ4RWJSU19PakQ0WmR2WFFSU2hIN2tWdXIwbDBlMVFld1pnNEJ5UlY5YVhZOE9Wd01JYmxWWWtxZGI3M3NrVVhRSDh6UnU5YjlrVTh0UGZRcnhQYUZtWWJERERfS0Y3ck1wWExNTzZqQU9fLW8zTVRzOW1DcE5DOEthZTdMX00?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5",
+     "source": "Business Insider",
+     "published": "2026-12-24"
     },
     {
      "title": "Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUXMwWmFXVmFjTnY0UWJtck9qVXR0QWpRVnlRR3RtMmxpdDRjNlNzTVBZZ3NQY085cHpidnNDVnhxcEtFOHlMNHhObTBrWmdKSXFYZUxLYjZ6Ti0wMHZxUXZLamtYUU05Wkdtc0d3ZzBNUzhndDhHRWJSSmI0eVJvV0l3ZHRNMUZXQm5yejVrQU5saWFGVkdaNExiWkZKOEg5SW52ZU4zdnhRZzJaa2JqbGZxVy1sQ0h5Ylg4?oc=5",
      "source": "Trefis",
      "published": "2026-12-23"
-    },
-    {
-     "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNUlUc1RSMzVsbGVjQktReVd5eVBnOGU0Z3VRaDhibXhiZUhMNzFCRmZXallmWGR0RW90TlJoMEE5bjJtaWl6Vm12ZHJPYnVGRTdvclh2Nkt0SXdsUkd2QWRnaU1lcmI1d1N0Y3VQWkVqZGFCM1p0UDFvM2R3b3JYQVBQWFd2emp0bTNITl94MEV3OHM0TFdEa3lqRlFUY3Nxdk42ZGpn?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-22"
     }
    ],
    "narrative": "Microsoft rose 1.4% to 466.63 on 2026-12-24; the technical score is 62/100 (constructive). Price is above the 20-day average, and price is above the 200-day average (long-term uptrend). RSI 50: neutral momentum. Chart levels: support near 432.1 and resistance near 477.55. Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.",
@@ -1935,29 +1935,29 @@
    "backtest": {
     "horizon": 20,
     "days": 207,
-    "base_avg_return": -0.010801253752848225,
+    "base_avg_return": -0.010801254169724125,
     "base_hit_rate": 0.40096618357487923,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 64,
-      "avg_return": -0.024106652908050155,
+      "avg_return": -0.02410665179044849,
       "hit_rate": 0.296875
      },
      {
       "bucket": "40–60",
       "days": 62,
-      "avg_return": -0.008865171566119804,
+      "avg_return": -0.00886517395144132,
       "hit_rate": 0.43548387096774194
      },
      {
       "bucket": "score ≥ 60",
       "days": 81,
-      "avg_return": -0.0017702852299375782,
+      "avg_return": -0.0017702853525287335,
       "hit_rate": 0.4567901234567901
      }
     ],
-    "edge": 0.009030968522910647,
+    "edge": 0.009030968817195392,
     "verdict": "Historically, high scores were followed by better-than-average 20-day returns for this symbol."
    },
    "news": [
@@ -1971,7 +1971,7 @@
      "title": "Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13RkV3Z3AtOWNUNWNkeEcxV2ZFOUFzMXRTR0tRQUp3MVJ5MjctTTRzMkdwUzF2UnpaUS1yTGJNZnJydU13V0N1MUNn?oc=5",
      "source": "StockInvest.us",
-     "published": "2026-12-21"
+     "published": "2026-12-23"
     },
     {
      "title": "Tencent Stock Climbs as It Buys Back HK$636 Million of Shares in a Day - TradingView",
@@ -2731,9 +2731,9 @@
      "all_days_avg_return": 0.0204
     },
     "headlines": [
+     "META_TITLE_QUOTE - Yahoo Finance",
      "What To Watch Before Buying Nvidia Stock In 2027 - Forbes",
-     "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-     "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock - Barron's"
+     "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq"
     ]
    },
    "assessment": {
@@ -2821,32 +2821,38 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.02035077264231166,
+    "base_avg_return": 0.02035077582472709,
     "base_hit_rate": 0.6255924170616114,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 21,
-      "avg_return": 0.035388303317433825,
+      "avg_return": 0.03538835449404156,
       "hit_rate": 0.5714285714285714
      },
      {
       "bucket": "40–60",
       "days": 50,
-      "avg_return": 0.012907241986079539,
+      "avg_return": 0.012907249905604672,
       "hit_rate": 0.7
      },
      {
       "bucket": "score ≥ 60",
       "days": 140,
-      "avg_return": 0.020753546846840516,
+      "avg_return": 0.020753541138302214,
       "hit_rate": 0.6071428571428571
      }
     ],
-    "edge": 0.00040277420452885723,
+    "edge": 0.0004027653135751236,
     "verdict": "Historically, the score made little difference to 20-day returns for this symbol."
    },
    "news": [
+    {
+     "title": "META_TITLE_QUOTE - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-25"
+    },
     {
      "title": "What To Watch Before Buying Nvidia Stock In 2027 - Forbes",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5",
@@ -2854,16 +2860,10 @@
      "published": "2026-12-22"
     },
     {
-     "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-18"
-    },
-    {
-     "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock - Barron's",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-     "source": "Barron's",
-     "published": "2026-12-22"
+     "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVkySkpNbDlaQzZ3dlBnaHFxU3pJekFMNm01VTFxS240cW82amZCT0pnbVJXYTBCN1lveHlyeWt4SWJIcVVPVFYtc2hlcEVlSlNwc0lrN0YxRkxtYUxJZGdKcVRVVTh4TENZTEFGd1RRWXJLSHRrZktBaGFmeUZlV1VjRjJjMng4T0ZBZlo4NkJSUVhpUXdwVzNtYWRyUmwtcmhCZEFUY0RKN3VuYTQtYWp2dy00ZW8?oc=5",
+     "source": "Nasdaq",
+     "published": "2026-12-23"
     }
    ],
    "narrative": "Nvidia rose 0.7% to 141.83 on 2026-12-24; the technical score is 44/100 (neutral). Price is above the 20-day average, and price is below the 200-day average (long-term downtrend). RSI 47: neutral momentum. Watch: very high volatility (69% annualised). Chart levels: support near 124.3 and resistance near 163.63. Historically, the score made little difference to 20-day returns for this symbol.",
@@ -3619,9 +3619,9 @@
      "all_days_avg_return": 0.0041
     },
     "headlines": [
+     "Reliance Industries Stock Price Forecast. Should You Buy RELIANCE.NS? - StockInvest.us",
      "Reliance Industries slips Monday, underperforms market - MarketWatch",
-     "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo",
-     "Promoter entities transfer 50.94% stake in Network18 to Reliance Industries - The Economic Times"
+     "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo"
     ]
    },
    "assessment": {
@@ -3711,32 +3711,38 @@
    "backtest": {
     "horizon": 20,
     "days": 209,
-    "base_avg_return": 0.004100168441327047,
+    "base_avg_return": 0.004100167942675155,
     "base_hit_rate": 0.47368421052631576,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 53,
-      "avg_return": 0.019015708050424036,
+      "avg_return": 0.019015707688843014,
       "hit_rate": 0.5849056603773585
      },
      {
       "bucket": "40–60",
       "days": 58,
-      "avg_return": 0.01285670077480068,
+      "avg_return": 0.012856703067914945,
       "hit_rate": 0.39655172413793105
      },
      {
       "bucket": "score ≥ 60",
       "days": 98,
-      "avg_return": -0.009148836401771025,
+      "avg_return": -0.00914883862682285,
       "hit_rate": 0.45918367346938777
      }
     ],
-    "edge": -0.013249004843098072,
+    "edge": -0.013249006569498005,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
+    {
+     "title": "Reliance Industries Stock Price Forecast. Should You Buy RELIANCE.NS? - StockInvest.us",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zd2NGTndPZkRaUC1jaWlLLWRVR21la1QzU2laeG9UemFSaU85R0xuQWdpQlF4OTRqY3V3WG5rRG1SX21xaERBdUI5eUdJb3hqeFE?oc=5",
+     "source": "StockInvest.us",
+     "published": "2026-12-23"
+    },
     {
      "title": "Reliance Industries slips Monday, underperforms market - MarketWatch",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZl9UZUdVaGNleHd3bS1GSFBZWUwzUkRvTFdFbEl3M2pRZFAwVTJnY0lUd3R4SWhKbVAxNkxYNXhOcS0tZVIzcE1HWU1nTFB4bENDbk1DQTh0WWVKZHEtQWhBb2g3eC1LUzdzS3V6bEc0MUZsY1IyUExkTzR4LXBxTzFsVjdzd3RWXzVPUXhVUnV1UWdLSmpJUDRlbjNybGM0Vm1OdWJVWkdDdjFwM1E?oc=5",
@@ -3747,12 +3753,6 @@
      "title": "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX1hWRGdFd2dEbEd1anJ3VEk0d1lENElpRHAySklFV2V0V1NnbTcxd25WQkpOY0EtSDA4MEEyVHRGa3R0MHlTLUU1ZnF2eVJzUnVGaEItTC15cEgwRkl4X1NPMzdibFVRdU9lQWVDMEIxc1lMeGc2VXhGbTJZeUV6dFZZQV94aG1yQzZLUGhCd2J5cldPX2pKTy16ZDVjU1h5SVJ2OXk0TlV4akRWX1poa1VubTJVdVJzZTBLRDJnWE9mNWUtWDgtY0RfR0hLTVVIM1dkRnI3RHdPTm5NX1drUEZ5aVNYakRTOEZwZg?oc=5",
      "source": "Kotak Neo",
-     "published": "2026-12-23"
-    },
-    {
-     "title": "Promoter entities transfer 50.94% stake in Network18 to Reliance Industries - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFR5RWRYaDN1dUxrYnhKN0hST2cwVml1SXdsMGc1bmozLVdxWVRYQzRzQl8xdzdyY1QzaWVfcnFrNEprc3ZxUmthVkpGenlwaWZzVXBMSXdidHBjX2puN0VKemZfTS1rWldlOG0xWE9FQ0otVnJaNzhLSE8tZzU4dGhtV1kyWUVPQzFVWUlwM2FjWGJub3RyV2dzZmxVNHRnQzdaSEliU01fZlJRNmNoSGJrZUxqSlA4aVJYRGwzNXd4ME1fTjU5UENBeXdmUmRTU2tBN21lTG5YZGpYWTg0NWViWDVsSldIX3A3dUlOM3Z3S3VmR2o3RVZVc9IBgAJBVV95cUxON3VLcWRDZGtaS0NpLTh3NEJTeERReUVuYXVwS1lCVGRTQk5wY1dieHdNNGVMaG1OMkJ2dVl3WjM4cUl4NDUxbVA1Z04tUVp6QXcxcnZPNDluaXNkZzhrWjN6Rl9jU1JBVFJTMmlKMkhVOThBRGQtdTA3U1FHdkJyRFJXbXZPaWRKODBSQ0xOUDZKbkxhYTd6RHlRT0dncklVc3FGS0xac2Q3elBGbjVzNHJfcXIzT05QemFpUlVuRnBVTXV1aGdpMXY4YVpMODRkcU9HM01XOWtudm1hQW44bFhOdVprUUVjOVZNdFZJb25pdFR4cGhSeFFkU05tT0NJ?oc=5",
-     "source": "The Economic Times",
      "published": "2026-12-23"
     }
    ],

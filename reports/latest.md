@@ -1,6 +1,6 @@
 # Daily Stock Brief — 2026-12-24
 
-_Generated 2026-12-25 02:45 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
+_Generated 2026-12-26 02:38 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
 
 | Symbol | Close | 1D | 20D | Score | Condition |
 |---|---:|---:|---:|---:|---|
@@ -39,9 +39,9 @@ Apple rose 0.9% to 345.67 on 2026-12-24; the technical score is 84/100 (strong u
 | score ≥ 60 | 144 | +2.1% | 65% |
 
 **Headlines**
+- [META_TITLE_QUOTE - Yahoo Finance](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5) — Yahoo Finance 2026-12-25
+- [AAPL Stock Quote Price and Forecast - CNN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5) — CNN 2026-12-24
 - [How to Buy Apple Stock (AAPL): Everything You Need to Know - The Motley Fool](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVlYMDl5NVZSUW9mUkxodEZ3Z2l0bk9uMVJkeXJvM0pVYk04Sk90MjRmMk5GZmV5OHpNRHY2SW81UEJMMlF2V0xoNks3akw5SWJyZVlFZVd1RWRPRG9BZ3hrWjlQakZwcDdualN1TkUtOWcwWDdmZHBhWnFXTFFvTEx5b1R4QWpv?oc=5) — The Motley Fool 2026-12-22
-- [What Could Send Apple Stock Higher? - Trefis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFRSOGJveElJYmxGMUpNdU1SNzlOOHFlTG9jeWRtZFJZQUJIYWxuaEZxWDlfWmlQVXZSTEZCZ09ZTmdJZUE1djl3WVVNdGczcnBuLXZNX1VIOHNtUzgtSDRnVFc4ZkpBTVE3LVRQUzRrT3lUT2hFTnFIbHIwdkZVQ3VaZFlZV0phY3pYTnV2eVFLUUlsYUFIem5lbw?oc=5) — Trefis 2026-12-23
-- [Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2JzSmZxQkI2bXFXSGlaUlZ5a3d0WEx0eENfZW5td3VxN1BqcS1GWWhGSmNMWktCTkpOX2dLNXhuV2JMMFZMZmluNDA1OEZVTHdDMUpqeE54ZXFEWURKdUNodDUyTFlSU0ZjeHQybjJtOVlqM1ZmVUZyMEo0czVjcHVKclhVQ3ZXUlFDa2dmb19yZkJO?oc=5) — Yahoo Finance 2026-12-18
 
 
 ## MSFT · Microsoft
@@ -73,9 +73,9 @@ Microsoft rose 1.4% to 466.63 on 2026-12-24; the technical score is 62/100 (cons
 | score ≥ 60 | 119 | +0.2% | 55% |
 
 **Headlines**
-- [Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Business Daily](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzJUaXhsTXZpOFZISk50T2tELWRlZmp0UmhiRklzNUY3SzMzb3BjOW1iSnRvOWtkMUVwbndvNlpsbHlQYzRZY3JMdEw1aTVzQzVGYXdoUElyTlJ6M3lhS3hsUHlkZ01rTDZvQzJ2N2dTVXl6dnJhNjNVblJCV0FPSXAzTXdFajBMajJVd0NMQ21UbTVzOXJB?oc=5) — Investor's Business Daily 2026-12-18
+- [Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0 - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1lqSGRRM3Nuck13amZld05WejFrSjYxMXQ4RWJSU19PakQ0WmR2WFFSU2hIN2tWdXIwbDBlMVFld1pnNEJ5UlY5YVhZOE9Wd01JYmxWWWtxZGI3M3NrVVhRSDh6UnU5YjlrVTh0UGZRcnhQYUZtWWJERERfS0Y3ck1wWExNTzZqQU9fLW8zTVRzOW1DcE5DOEthZTdMX00?oc=5) — Yahoo Finance 2026-12-19
+- [Microsoft Corp (MSFT) Stock Price and Data - Business Insider](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5) — Business Insider 2026-12-24
 - [Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUXMwWmFXVmFjTnY0UWJtck9qVXR0QWpRVnlRR3RtMmxpdDRjNlNzTVBZZ3NQY085cHpidnNDVnhxcEtFOHlMNHhObTBrWmdKSXFYZUxLYjZ6Ti0wMHZxUXZLamtYUU05Wkdtc0d3ZzBNUzhndDhHRWJSSmI0eVJvV0l3ZHRNMUZXQm5yejVrQU5saWFGVkdaNExiWkZKOEg5SW52ZU4zdnhRZzJaa2JqbGZxVy1sQ0h5Ylg4?oc=5) — Trefis 2026-12-23
-- [Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028? - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNUlUc1RSMzVsbGVjQktReVd5eVBnOGU0Z3VRaDhibXhiZUhMNzFCRmZXallmWGR0RW90TlJoMEE5bjJtaWl6Vm12ZHJPYnVGRTdvclh2Nkt0SXdsUkd2QWRnaU1lcmI1d1N0Y3VQWkVqZGFCM1p0UDFvM2R3b3JYQVBQWFd2emp0bTNITl94MEV3OHM0TFdEa3lqRlFUY3Nxdk42ZGpn?oc=5) — Yahoo Finance 2026-12-22
 
 
 ## 0700.HK · Tencent
@@ -108,7 +108,7 @@ Tencent fell 0.5% to 358.8 on 2026-12-24; the technical score is 47/100 (neutral
 
 **Headlines**
 - [Tencent Music Entertainment Group (1698.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRzZqWTlZbjhZZmZMRHhZUnVRWW5famM5VnN0S0JMSXRPa2Vmd2FpSjNaQU5WbUtGU1FYZzJaTUQ5S0ZqaVpkZEh2RHg3b3ZQSWVtcXFB?oc=5) — Yahoo! Finance Canada 2026-12-24
-- [Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us](https://news.google.com/rss/articles/CBMiSkFVX3lxTE13RkV3Z3AtOWNUNWNkeEcxV2ZFOUFzMXRTR0tRQUp3MVJ5MjctTTRzMkdwUzF2UnpaUS1yTGJNZnJydU13V0N1MUNn?oc=5) — StockInvest.us 2026-12-21
+- [Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us](https://news.google.com/rss/articles/CBMiSkFVX3lxTE13RkV3Z3AtOWNUNWNkeEcxV2ZFOUFzMXRTR0tRQUp3MVJ5MjctTTRzMkdwUzF2UnpaUS1yTGJNZnJydU13V0N1MUNn?oc=5) — StockInvest.us 2026-12-23
 - [Tencent Stock Climbs as It Buys Back HK$636 Million of Shares in a Day - TradingView](https://news.google.com/rss/articles/CBMiygFBVV95cUxNblpxc0RsN1pNc0dNcG5RVWNuYk9rVGpFNzZINnJhUTBUb21XdWNfeldsY2NQYVVPUFcwdTMwQW11Q2V0VExuaFhfVEdEclVJbEdMdmJMY1d6N0xfbFlWelNWbF9rb2ZSaHJRVFBjelRUZlZWUVBqY3Bua1dOSEdaNjljVXppTVY4Q2JuRy1TbnZEaVliSnZlY01SaTZvTmo2aFh5RllfMGRIbXZaclp3bGtjWjFQZjNFSGh2d0Z4NmVGM1Nxbl9hcTRn?oc=5) — TradingView 2026-12-23
 
 
@@ -144,9 +144,9 @@ Nvidia rose 0.7% to 141.83 on 2026-12-24; the technical score is 44/100 (neutral
 | score ≥ 60 | 140 | +2.1% | 61% |
 
 **Headlines**
+- [META_TITLE_QUOTE - Yahoo Finance](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5) — Yahoo Finance 2026-12-25
 - [What To Watch Before Buying Nvidia Stock In 2027 - Forbes](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5) — Forbes 2026-12-22
-- [See How Much Nvidia Stock Is Held by Members of Congress - WSJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5) — WSJ 2026-12-18
-- [Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock - Barron's](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5) — Barron's 2026-12-22
+- [Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVkySkpNbDlaQzZ3dlBnaHFxU3pJekFMNm01VTFxS240cW82amZCT0pnbVJXYTBCN1lveHlyeWt4SWJIcVVPVFYtc2hlcEVlSlNwc0lrN0YxRkxtYUxJZGdKcVRVVTh4TENZTEFGd1RRWXJLSHRrZktBaGFmeUZlV1VjRjJjMng4T0ZBZlo4NkJSUVhpUXdwVzNtYWRyUmwtcmhCZEFUY0RKN3VuYTQtYWp2dy00ZW8?oc=5) — Nasdaq 2026-12-23
 
 
 ## RELIANCE.NS · Reliance Industries
@@ -181,7 +181,7 @@ Reliance Industries fell 0.5% to 1,228.8 on 2026-12-24; the technical score is 4
 | score ≥ 60 | 98 | -0.9% | 46% |
 
 **Headlines**
+- [Reliance Industries Stock Price Forecast. Should You Buy RELIANCE.NS? - StockInvest.us](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zd2NGTndPZkRaUC1jaWlLLWRVR21la1QzU2laeG9UemFSaU85R0xuQWdpQlF4OTRqY3V3WG5rRG1SX21xaERBdUI5eUdJb3hqeFE?oc=5) — StockInvest.us 2026-12-23
 - [Reliance Industries slips Monday, underperforms market - MarketWatch](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZl9UZUdVaGNleHd3bS1GSFBZWUwzUkRvTFdFbEl3M2pRZFAwVTJnY0lUd3R4SWhKbVAxNkxYNXhOcS0tZVIzcE1HWU1nTFB4bENDbk1DQTh0WWVKZHEtQWhBb2g3eC1LUzdzS3V6bEc0MUZsY1IyUExkTzR4LXBxTzFsVjdzd3RWXzVPUXhVUnV1UWdLSmpJUDRlbjNybGM0Vm1OdWJVWkdDdjFwM1E?oc=5) — MarketWatch 2026-12-21
 - [Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX1hWRGdFd2dEbEd1anJ3VEk0d1lENElpRHAySklFV2V0V1NnbTcxd25WQkpOY0EtSDA4MEEyVHRGa3R0MHlTLUU1ZnF2eVJzUnVGaEItTC15cEgwRkl4X1NPMzdibFVRdU9lQWVDMEIxc1lMeGc2VXhGbTJZeUV6dFZZQV94aG1yQzZLUGhCd2J5cldPX2pKTy16ZDVjU1h5SVJ2OXk0TlV4akRWX1poa1VubTJVdVJzZTBLRDJnWE9mNWUtWDgtY0RfR0hLTVVIM1dkRnI3RHdPTm5NX1drUEZ5aVNYakRTOEZwZg?oc=5) — Kotak Neo 2026-12-23
-- [Promoter entities transfer 50.94% stake in Network18 to Reliance Industries - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFR5RWRYaDN1dUxrYnhKN0hST2cwVml1SXdsMGc1bmozLVdxWVRYQzRzQl8xdzdyY1QzaWVfcnFrNEprc3ZxUmthVkpGenlwaWZzVXBMSXdidHBjX2puN0VKemZfTS1rWldlOG0xWE9FQ0otVnJaNzhLSE8tZzU4dGhtV1kyWUVPQzFVWUlwM2FjWGJub3RyV2dzZmxVNHRnQzdaSEliU01fZlJRNmNoSGJrZUxqSlA4aVJYRGwzNXd4ME1fTjU5UENBeXdmUmRTU2tBN21lTG5YZGpYWTg0NWViWDVsSldIX3A3dUlOM3Z3S3VmR2o3RVZVc9IBgAJBVV95cUxON3VLcWRDZGtaS0NpLTh3NEJTeERReUVuYXVwS1lCVGRTQk5wY1dieHdNNGVMaG1OMkJ2dVl3WjM4cUl4NDUxbVA1Z04tUVp6QXcxcnZPNDluaXNkZzhrWjN6Rl9jU1JBVFJTMmlKMkhVOThBRGQtdTA3U1FHdkJyRFJXbXZPaWRKODBSQ0xOUDZKbkxhYTd6RHlRT0dncklVc3FGS0xac2Q3elBGbjVzNHJfcXIzT05QemFpUlVuRnBVTXV1aGdpMXY4YVpMODRkcU9HM01XOWtudm1hQW44bFhOdVprUUVjOVZNdFZJb25pdFR4cGhSeFFkU05tT0NJ?oc=5) — The Economic Times 2026-12-23
 
