@@ -1,6 +1,6 @@
 # Daily Stock Brief — 2026-12-31
 
-_Generated 2027-01-01 03:13 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
+_Generated 2027-01-02 02:55 UTC. For research and education only — not investment advice. Scores describe past price and volume behaviour; they are not predictions. Do your own research and consider a licensed adviser._
 
 | Symbol | Close | 1D | 20D | Score | Condition |
 |---|---:|---:|---:|---:|---|
@@ -40,7 +40,7 @@ Apple fell 0.8% to 337.33 on 2026-12-31; the technical score is 55/100 (neutral)
 
 **Headlines**
 - [AAPL Stock Quote Price and Forecast - CNN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5) — CNN 2026-12-31
-- [Apple Futures - CME Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5) — CME Group 2026-12-29
+- [Apple Futures - CME Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5) — CME Group 2026-12-31
 - [Apple Stock (AAPL): A Premium Business Worth a Premium Price - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5) — Yahoo Finance 2026-12-28
 
 
@@ -97,17 +97,17 @@ Reliance Industries rose 0.8% to 1,231.0 on 2026-12-31; the technical score is 3
 
 **Levels** — support: 1,220.80, 1,152.35 · resistance: 1,251.50, 1,271.30, 1,297.45 · ATR 1.9% of price
 
-**Backtest (20-day forward returns, 209 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
+**Backtest (20-day forward returns, 208 days)** — Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.
 
 | Score bucket | Days | Avg return | Positive |
 |---|---:|---:|---:|
-| all days | 209 | +0.3% | 46% |
-| score < 40 | 53 | +1.9% | 58% |
-| 40–60 | 58 | +1.3% | 40% |
-| score ≥ 60 | 98 | -1.2% | 44% |
+| all days | 208 | +0.3% | 47% |
+| score < 40 | 47 | +2.3% | 57% |
+| 40–60 | 63 | +0.9% | 41% |
+| score ≥ 60 | 98 | -1.0% | 46% |
 
 **Headlines**
-- [Reliance Industries slips Wednesday, still outperforms market - MarketWatch](https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1FnT2dMZWZ3T2FScXJ0THhBb0cyZHFDUWpVakNNWVVlQ0lySDRTc2JLN19xeUstVzMwV0Z1LS11SjJFcUp4Tl9YOVQ5RFpwY3JVNXlsQ1dZVGJTNFpldkZqM1RYMzMyaXkwVkVpREtRY1RLdUZXSU5tTjdsVC1oemo3VXdIMGNnSGloaFFhRnZwTU5HVWlaazFnM2V2VUt4MHpSTWZzQUxxRXppZjZKT29lNmstWms?oc=5) — MarketWatch 2026-12-30
+- [Reliance Industries slides Tuesday, outperforms competitors - MarketWatch](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGxQeU45WDAyY1RrcGxyZng2RGUta21YTlEwcU04c2kwM1IzQnVsODh4dE85aHI0alBMY0tDUGVZNW85SHU4eFBGQ3E5U1gtbzM3WVUwcTI3X2J3QkNIMzgxdktjck96eEVPZDNnMHJsdGc5MFhhSnRtUDVoMHFUTWRTV2RiaDUydEkxWDBVT1BDSTBXa0VHc05OME0tcVhxT0NlR19LclVmQWpsdDhEVm1FN0c?oc=5) — MarketWatch 2026-12-29
 - [Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit - NDTV Profit](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENDSmJrV3dQLUZQN3NPODNxaktSZUxoMHZXaTFKakUxeUdlSW0zYW5hYzcxT1BrRWhGOFFkdUFhTFJUNW9TczB0eXViWjBsZS1vZGM0SDlQbnJFSGVkaWV1MGp6eXpoaFEzTVJxY2xQeTFlZUJNVk9hTG15MHNBX3B3TE4xbkJhdFcyUTU3bVZLMlR6UDN4emI4bnJjQjBSNjlTenprZXNoWlhwd3pkbnFIX3BkTXRhOHpNRExhUENneDMyNVhLT05HONIB0wFBVV95cUxONHlSUGFiY3JQYWV2NS1zeXRPX1g2akZ0b05fRVJPcXV5a2xyR1c1Z2lIQzRzekNaTzdadlBvMFVFbUMzQWNMUFFjRV9weURLa2JIMWIzanZRRFo5VU9vTEg0eE5sWVl2bm4wWUJ1b2M5V01rbFpfZHR2QUdZZy1GbldCdEVoczZ5MC1wWEFjUl9rUGQtc2FuQ2plZHMtV1lyNU5ZbVpLMW5JS0JrSTc4bkZwWldtdUV4OHlZQXRYbm9mZmY2c3JWSXNTTWJqRi04RC1r?oc=5) — NDTV Profit 2026-12-29
 - [LCC Projects Bags ₹46.97 Crore Reliance Industries Contract With 180-Day Execution Deadline; What Investors Should Know - Kotak Neo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTjBkUTRXUzhhUmpvU1hhR21nTzV6Vi1NWkFDRURJRjVObzFraVFDVFhIdFNrU29jLWpXd0M2XzFoNzgzbGtla1UyT0o1YURHdmc0ankwUkFmU3Y5MTVpMXJocXQ3b3ZydkxKOWNRQzlWa1VFUUFCa1RudWdPOVkyVm9FM0ZWYkd0dXp2YW1XMVlaRHhIYmhmQWpWcWxDZTZESHJGUDZMaUVIMFA5R0RhRUdwOExsX0ltZ3l0MlN0eGpSLWJKeGg1LThzSmR0UFVSTUZSSU5nLUMwa2hPUDRuZ0VhV014eWpUNTFr?oc=5) — Kotak Neo 2026-12-26
 
@@ -141,9 +141,9 @@ Tencent fell 1.1% to 349.0 on 2026-12-31; the technical score is 36/100 (weak). 
 | score ≥ 60 | 79 | +0.5% | 47% |
 
 **Headlines**
-- [Tencent Holdings Limited (0700.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yandpalBscEhnS1UtV3AxYXNOMGVVdjA0U3RMcGc4VjRrTl94aFlFbjBtYy0xREZvQVNyc0pUNmExRGZ4RkdjNzlESFM1T0xVdmxFUlV3?oc=5) — Yahoo! Finance Canada 2026-12-29
-- [Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us](https://news.google.com/rss/articles/CBMiSkFVX3lxTE13RkV3Z3AtOWNUNWNkeEcxV2ZFOUFzMXRTR0tRQUp3MVJ5MjctTTRzMkdwUzF2UnpaUS1yTGJNZnJydU13V0N1MUNn?oc=5) — StockInvest.us 2026-12-28
+- [Tencent Holdings Limited (0700.HK) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbmpobjdoQ05SLXZ0RnBHTGlUUjhzM2JuME51dU9pY0xTOW5EelBwZlNPRThoVThYWm8tMjNqRWpsdkowcXp5Q2RvcWNGMzhEVkxma3E0RkxTWEItV21Udk9qTkE2dw?oc=5) — Yahoo Finance Australia 2026-12-31
 - [Tencent Music Entertainment Group Stock | Price | Dividend | News (A3DTMX, KYG875771134) - extraETF](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EM0pNZVI2NXRzYW5VZG1LcVlud25lUktvVGhJZHRmWk9faE91YjlwYkJKZ09fN2pERHN2WVEwQ3VIMVJZZWVsMlZxV3hubzRXdnB4Vm9OSnQ2Vk91OFFJ?oc=5) — extraETF 2026-12-28
+- [Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDY4dmw5VmNSb3QxeFNqb1d5VV9GZUVPeXFnVHJ6RnI1R3RoSW84cVlXZHdKTVRGWm1lQVVhWWNTNm9zbTJQZHhQcFJaVTJPai1oWjBEa0RSV3p3WXVHblNpTVBGNzQtc1UyUF9IZnA5SjA2LUJ0S0M1SEtyMUZBNUVJSFdWYV92SVFjRkVLYw?oc=5) — Barron's 2026-12-30
 
 
 ## NVDA · Nvidia

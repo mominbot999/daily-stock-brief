@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 03:13 UTC",
+ "generated_at": "2027-01-02 02:55 UTC",
  "results": [
   {
    "symbol": "AAPL",
@@ -176,29 +176,29 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.02797805189932636,
+    "base_avg_return": 0.02797805101747642,
     "base_hit_rate": 0.6872037914691943,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 11,
-      "avg_return": 0.05921623430212844,
+      "avg_return": 0.059216255290463066,
       "hit_rate": 1.0
      },
      {
       "bucket": "40–60",
       "days": 53,
-      "avg_return": 0.042817517997465616,
+      "avg_return": 0.0428175137246642,
       "hit_rate": 0.7358490566037735
      },
      {
       "bucket": "score ≥ 60",
       "days": 147,
-      "avg_return": 0.020290217139923614,
+      "avg_return": 0.020290215844117193,
       "hit_rate": 0.6462585034013606
      }
     ],
-    "edge": -0.007687834759402747,
+    "edge": -0.007687835173359227,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
@@ -212,7 +212,7 @@
      "title": "Apple Futures - CME Group",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODBqZ2ZKZ0E3ajZRd1h6T2lvSkxZWHBGQkdMZGNTXzVkRlFidDlwdXg0dkpkb3FZYzU3bGRILXpPbUFLNW9wVThUYzhhX0hZZTBZMnZaTkh6UTRYUVE4WXdpb2VlcjBMcVZNVA?oc=5",
      "source": "CME Group",
-     "published": "2026-12-29"
+     "published": "2026-12-31"
     },
     {
      "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price - Yahoo Finance",
@@ -1061,29 +1061,29 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.014298417154511396,
+    "base_avg_return": 0.01429841745902882,
     "base_hit_rate": 0.5213270142180095,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 40,
-      "avg_return": 0.05801069880079105,
+      "avg_return": 0.05801069317639622,
       "hit_rate": 0.575
      },
      {
       "bucket": "40–60",
       "days": 53,
-      "avg_return": 0.007492581416043699,
+      "avg_return": 0.007492575433408401,
       "hit_rate": 0.39622641509433965
      },
      {
       "bucket": "score ≥ 60",
       "days": 118,
-      "avg_return": 0.0025375529874571766,
+      "avg_return": 0.00253755812566599,
       "hit_rate": 0.559322033898305
      }
     ],
-    "edge": -0.011760864167054219,
+    "edge": -0.011760859333362829,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
@@ -1852,11 +1852,11 @@
     "backtest": {
      "horizon_days": 20,
      "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here.",
-     "high_score_avg_return": -0.0118,
-     "all_days_avg_return": 0.0029
+     "high_score_avg_return": -0.0098,
+     "all_days_avg_return": 0.0031
     },
     "headlines": [
-     "Reliance Industries slips Wednesday, still outperforms market - MarketWatch",
+     "Reliance Industries slides Tuesday, outperforms competitors - MarketWatch",
      "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit - NDTV Profit",
      "LCC Projects Bags ₹46.97 Crore Reliance Industries Contract With 180-Day Execution Deadline; What Investors Should Know - Kotak Neo"
     ]
@@ -1944,38 +1944,38 @@
    },
    "backtest": {
     "horizon": 20,
-    "days": 209,
-    "base_avg_return": 0.0028559799896775745,
-    "base_hit_rate": 0.46411483253588515,
+    "days": 208,
+    "base_avg_return": 0.003123683817495729,
+    "base_hit_rate": 0.47115384615384615,
     "buckets": [
      {
       "bucket": "score < 40",
-      "days": 53,
-      "avg_return": 0.019015708050424036,
-      "hit_rate": 0.5849056603773585
+      "days": 47,
+      "avg_return": 0.022538308476923098,
+      "hit_rate": 0.574468085106383
      },
      {
       "bucket": "40–60",
-      "days": 58,
-      "avg_return": 0.01285670077480068,
-      "hit_rate": 0.39655172413793105
+      "days": 63,
+      "avg_return": 0.008754065138236834,
+      "hit_rate": 0.4126984126984127
      },
      {
       "bucket": "score ≥ 60",
       "days": 98,
-      "avg_return": -0.011802258711921433,
-      "hit_rate": 0.4387755102040816
+      "avg_return": -0.009806942531481575,
+      "hit_rate": 0.45918367346938777
      }
     ],
-    "edge": -0.014658238701599007,
+    "edge": -0.012930626348977304,
     "verdict": "Historically, high scores were followed by worse-than-average 20-day returns — treat the score with caution here."
    },
    "news": [
     {
-     "title": "Reliance Industries slips Wednesday, still outperforms market - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1FnT2dMZWZ3T2FScXJ0THhBb0cyZHFDUWpVakNNWVVlQ0lySDRTc2JLN19xeUstVzMwV0Z1LS11SjJFcUp4Tl9YOVQ5RFpwY3JVNXlsQ1dZVGJTNFpldkZqM1RYMzMyaXkwVkVpREtRY1RLdUZXSU5tTjdsVC1oemo3VXdIMGNnSGloaFFhRnZwTU5HVWlaazFnM2V2VUt4MHpSTWZzQUxxRXppZjZKT29lNmstWms?oc=5",
+     "title": "Reliance Industries slides Tuesday, outperforms competitors - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGxQeU45WDAyY1RrcGxyZng2RGUta21YTlEwcU04c2kwM1IzQnVsODh4dE85aHI0alBMY0tDUGVZNW85SHU4eFBGQ3E5U1gtbzM3WVUwcTI3X2J3QkNIMzgxdktjck96eEVPZDNnMHJsdGc5MFhhSnRtUDVoMHFUTWRTV2RiaDUydEkxWDBVT1BDSTBXa0VHc05OME0tcVhxT0NlR19LclVmQWpsdDhEVm1FN0c?oc=5",
      "source": "MarketWatch",
-     "published": "2026-12-30"
+     "published": "2026-12-29"
     },
     {
      "title": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit - NDTV Profit",
@@ -2735,9 +2735,9 @@
      "all_days_avg_return": -0.0109
     },
     "headlines": [
-     "Tencent Holdings Limited (0700.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us",
-     "Tencent Music Entertainment Group Stock | Price | Dividend | News (A3DTMX, KYG875771134) - extraETF"
+     "Tencent Holdings Limited (0700.HK) stock price, news, quote and history - Yahoo Finance Australia",
+     "Tencent Music Entertainment Group Stock | Price | Dividend | News (A3DTMX, KYG875771134) - extraETF",
+     "Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's"
     ]
    },
    "assessment": {
@@ -2816,7 +2816,7 @@
    "backtest": {
     "horizon": 20,
     "days": 208,
-    "base_avg_return": -0.010928829948870315,
+    "base_avg_return": -0.010928830524969025,
     "base_hit_rate": 0.375,
     "buckets": [
      {
@@ -2828,37 +2828,37 @@
      {
       "bucket": "40–60",
       "days": 63,
-      "avg_return": -0.018255594934564665,
+      "avg_return": -0.018255593899212233,
       "hit_rate": 0.38095238095238093
      },
      {
       "bucket": "score ≥ 60",
       "days": 79,
-      "avg_return": 0.005449515172930001,
+      "avg_return": 0.005449512830452341,
       "hit_rate": 0.46835443037974683
      }
     ],
-    "edge": 0.016378345121800315,
+    "edge": 0.016378343355421366,
     "verdict": "Historically, high scores were followed by better-than-average 20-day returns for this symbol."
    },
    "news": [
     {
-     "title": "Tencent Holdings Limited (0700.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yandpalBscEhnS1UtV3AxYXNOMGVVdjA0U3RMcGc4VjRrTl94aFlFbjBtYy0xREZvQVNyc0pUNmExRGZ4RkdjNzlESFM1T0xVdmxFUlV3?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-29"
-    },
-    {
-     "title": "Tencent Holdings Stock Price Forecast. Should You Buy TCEHY? - StockInvest.us",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13RkV3Z3AtOWNUNWNkeEcxV2ZFOUFzMXRTR0tRQUp3MVJ5MjctTTRzMkdwUzF2UnpaUS1yTGJNZnJydU13V0N1MUNn?oc=5",
-     "source": "StockInvest.us",
-     "published": "2026-12-28"
+     "title": "Tencent Holdings Limited (0700.HK) stock price, news, quote and history - Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbmpobjdoQ05SLXZ0RnBHTGlUUjhzM2JuME51dU9pY0xTOW5EelBwZlNPRThoVThYWm8tMjNqRWpsdkowcXp5Q2RvcWNGMzhEVkxma3E0RkxTWEItV21Udk9qTkE2dw?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-31"
     },
     {
      "title": "Tencent Music Entertainment Group Stock | Price | Dividend | News (A3DTMX, KYG875771134) - extraETF",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EM0pNZVI2NXRzYW5VZG1LcVlud25lUktvVGhJZHRmWk9faE91YjlwYkJKZ09fN2pERHN2WVEwQ3VIMVJZZWVsMlZxV3hubzRXdnB4Vm9OSnQ2Vk91OFFJ?oc=5",
      "source": "extraETF",
      "published": "2026-12-28"
+    },
+    {
+     "title": "Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDY4dmw5VmNSb3QxeFNqb1d5VV9GZUVPeXFnVHJ6RnI1R3RoSW84cVlXZHdKTVRGWm1lQVVhWWNTNm9zbTJQZHhQcFJaVTJPai1oWjBEa0RSV3p3WXVHblNpTVBGNzQtc1UyUF9IZnA5SjA2LUJ0S0M1SEtyMUZBNUVJSFdWYV92SVFjRkVLYw?oc=5",
+     "source": "Barron's",
+     "published": "2026-12-30"
     }
    ],
    "narrative": "Tencent fell 1.1% to 349.0 on 2026-12-31; the technical score is 36/100 (weak). Price is above the 20-day average, and price is below the 200-day average (long-term downtrend). RSI 46: neutral momentum. Chart levels: support near 334.93 and resistance near 358.2. Historically, high scores were followed by better-than-average 20-day returns for this symbol.",
@@ -3700,29 +3700,29 @@
    "backtest": {
     "horizon": 20,
     "days": 211,
-    "base_avg_return": 0.020211329899311382,
+    "base_avg_return": 0.020211328170527468,
     "base_hit_rate": 0.6255924170616114,
     "buckets": [
      {
       "bucket": "score < 40",
       "days": 22,
-      "avg_return": 0.02567069461204434,
+      "avg_return": 0.025670673851562218,
       "hit_rate": 0.5454545454545454
      },
      {
       "bucket": "40–60",
       "days": 50,
-      "avg_return": 0.01644231056421279,
+      "avg_return": 0.016442311909235292,
       "hit_rate": 0.72
      },
      {
       "bucket": "score ≥ 60",
       "days": 139,
-      "avg_return": 0.02070302013725962,
+      "avg_return": 0.02070302031500116,
       "hit_rate": 0.60431654676259
      }
     ],
-    "edge": 0.000491690237948237,
+    "edge": 0.0004916921444736919,
     "verdict": "Historically, the score made little difference to 20-day returns for this symbol."
    },
    "news": [
